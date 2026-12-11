@@ -9,7 +9,7 @@ Windows Policy Inspector is a portable app for anyone who's opened Windows Setti
 
 **Find out why a Windows setting is greyed out and whether you can change it.** Windows Policy Inspector is a portable Windows app for messages like “Some settings are managed by your organization” or “Task Manager has been disabled by your administrator.” It shows the rule behind a setting when Windows can identify it. For supported local rules, you can remove the restriction and keep a backup in case you want to undo the change.
 
-**Download [Windows Policy Inspector]([outputs/Windows-Policy-Inspector.exe](https://github.com/tech-salman/WPI/raw/refs/heads/main/Windows-Policy-Inspector.exe))**  
+**Download [Windows Policy Inspector](https://github.com/tech-salman/WPI/raw/refs/heads/main/Windows-Policy-Inspector.exe)**  
 
 ## Why does my personal PC say “managed by your organization”?
 
