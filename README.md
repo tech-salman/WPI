@@ -1,5 +1,6 @@
 # WPI - Windows Policy Inspector
 ## Windows Policy Inspector (WPI)
+**Download [Windows Policy Inspector](https://github.com/tech-salman/WPI/raw/refs/heads/main/Windows-Policy-Inspector.exe)**  
 
 Windows Policy Inspector is a portable app for anyone who's opened Windows Settings, seen **“Some settings are managed by your organization,”** and wondered who changed their personal PC. WPI helps you find the rule behind a locked setting, see whether it affects your account or the whole computer, and undo supported local changes with a backup.
 
